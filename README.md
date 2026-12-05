@@ -305,6 +305,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1251-average-selling-price](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/1251-average-selling-price) |
 | [1280-students-and-examinations](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/1280-students-and-examinations) |
 | [1327-list-the-products-ordered-in-a-period](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/1327-list-the-products-ordered-in-a-period) |
+| [1378-replace-employee-id-with-the-unique-identifier](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/1378-replace-employee-id-with-the-unique-identifier) |
 | [1517-find-users-with-valid-e-mails](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/1517-find-users-with-valid-e-mails) |
 | [1661-average-time-of-process-per-machine](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/1661-average-time-of-process-per-machine) |
 ## Floyd's Cycle Finding Algorithm
