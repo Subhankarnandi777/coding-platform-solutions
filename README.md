@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0039-combination-sum) |
 | [0046-permutations](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0046-permutations) |
 | [0051-n-queens](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0055-jump-game) |
 | [0073-set-matrix-zeroes](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/0073-set-matrix-zeroes) |
@@ -121,6 +122,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0005-longest-palindromic-substring) |
+| [0053-maximum-subarray](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0392-is-subsequence](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0392-is-subsequence) |
@@ -162,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0004-median-of-two-sorted-arrays) |
+| [0053-maximum-subarray](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0240-search-a-2d-matrix-ii) |
 ## Simulation
