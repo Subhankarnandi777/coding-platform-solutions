@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0090-subsets-ii](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0090-subsets-ii) |
 | [0118-pascals-triangle](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0118-pascals-triangle) |
 | [0136-single-number](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0136-single-number) |
+| [0152-maximum-product-subarray](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0204-count-primes) |
@@ -125,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0053-maximum-subarray](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0055-jump-game) |
 | [0118-pascals-triangle](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0118-pascals-triangle) |
+| [0152-maximum-product-subarray](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0509-fibonacci-number) |
 ## Greedy
