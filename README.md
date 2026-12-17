@@ -319,6 +319,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1587-bank-account-summary-ii](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/1587-bank-account-summary-ii) |
 | [1661-average-time-of-process-per-machine](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/1661-average-time-of-process-per-machine) |
+| [1693-daily-leads-and-partners](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/1693-daily-leads-and-partners) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
