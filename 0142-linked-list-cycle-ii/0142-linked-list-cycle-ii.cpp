@@ -9,25 +9,22 @@
 class Solution {
 public:
     ListNode *detectCycle(ListNode *head) {
-        ListNode *slow = head;
-        ListNode *fast = head;
+        ListNode* slow = head;
+        ListNode* fast = head;
 
-        while (fast && fast->next) {
-            slow = slow->next;
-            fast = fast->next->next;
+        while(fast != NULL && fast -> next != NULL){
+            fast = fast -> next -> next;
+            slow = slow -> next;
 
-            if (slow == fast) {
-                slow = head;
-
-                while (slow != fast) {
-                    slow = slow->next;
-                    fast = fast->next;
+            if(slow == fast){
+                while(head != slow){
+                    head = head -> next;
+                    slow = slow -> next;
                 }
-
                 return slow;
             }
-        }
 
+        }
         return NULL;
     }
 };
