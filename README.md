@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0204-count-primes) |
+| [0319-bulb-switcher](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/0319-bulb-switcher) |
 | [0367-valid-perfect-square](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0367-valid-perfect-square) |
 | [0441-arranging-coins](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/0441-arranging-coins) |
 | [0509-fibonacci-number](https://github.com/Subhankarnandi777/LEETCODE/tree/master/0509-fibonacci-number) |
@@ -383,4 +384,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/0303-range-sum-query-immutable) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/Subhankarnandi777/coding-platform-solutions/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
